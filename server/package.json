@@ -11,7 +11,7 @@
     "migrate:validate": "node -e \"const fs=require('fs'); const p='migrations/0001_init.sql'; if(!fs.existsSync(p)){console.error('missing migration',p); process.exit(2);} console.log('migrations ok');\""
   },
   "dependencies": {
-    "fastify": "^4.0.0",
+    "fastify": "^5.8.3",
     "fastify-cookie": "^5.7.0",
     "zod": "^3.0.0",
     "openid-client": "^5.0.0",
